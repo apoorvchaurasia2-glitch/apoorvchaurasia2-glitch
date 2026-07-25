@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋, I'm Apoorv Chaurasia
 
-<!--
-**apoorvchaurasia2-glitch/apoorvchaurasia2-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (Artificial Intelligence) Student at GL Bajaj Institute of Technology and Management.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Passionate about software development and AI
+- 🌱 Currently learning C, Python, Java, Git & GitHub
+- 🚀 Preparing for Smart India Hackathon (SIH)
+- 📚 Improving my problem-solving and DSA skills
+- 🎯 Goal: Build impactful software projects and become a skilled software engineer
+
+## 🛠️ Tech Stack
+
+- C
+- Python
+- Java
+- Git
+- GitHub
+
+## 📌 Current Focus
+
+- Building projects
+- Learning APIs
+- Backend development
+- AI integration
+
+## 📫 Connect With Me
+
+- LinkedIn: *(Add your profile link here later.)*
+
+---
+⭐ *Learning by building, one project at a time.*
